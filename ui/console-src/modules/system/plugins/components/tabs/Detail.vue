@@ -111,7 +111,7 @@ const pluginUpgradeModalVisible = ref(false);
     @close="conditionsModalVisible = false"
   />
   <div class="rounded-b-base overflow-hidden">
-    <div class="bg-surface flex items-center justify-between px-4 py-4 sm:px-6">
+    <div class="bg-surface flex items-center justify-between px-3.5 py-4">
       <div>
         <h3 class="text-foreground text-lg leading-6 font-medium">
           {{ $t("core.plugin.detail.header.title") }}
@@ -200,10 +200,7 @@ const pluginUpgradeModalVisible = ref(false);
         </VDropdown>
       </div>
     </div>
-    <div
-      v-if="errorAlertVisible && lastCondition"
-      class="w-full px-4 pb-2 sm:px-6"
-    >
+    <div v-if="errorAlertVisible && lastCondition" class="w-full px-3.5 pb-2">
       <VAlert color="danger" :title="lastCondition.reason" :closable="false">
         <template #description>
           <div class="overflow-x-auto">
@@ -231,7 +228,7 @@ const pluginUpgradeModalVisible = ref(false);
       </VAlert>
     </div>
     <div class="border-border border-t">
-      <VDescription>
+      <VDescription class="[&_.description-item-wrapper]:!px-3.5">
         <VDescriptionItem label="ID" :content="plugin?.metadata.name" />
         <VDescriptionItem
           :label="$t('core.plugin.detail.fields.description')"

@@ -102,7 +102,7 @@ const { handleExportThemeConfiguration, openSelectImportFileDialog } =
 
 <template>
   <div class="rounded-b-base overflow-hidden">
-    <div class="bg-surface px-4 py-4 sm:px-6">
+    <div class="bg-surface px-3.5 py-4">
       <div class="flex items-center justify-between">
         <div class="flex flex-row items-center gap-3">
           <VAvatar
@@ -171,7 +171,7 @@ const { handleExportThemeConfiguration, openSelectImportFileDialog } =
       </div>
     </div>
     <div class="border-border border-t">
-      <VDescription>
+      <VDescription class="[&_.description-item-wrapper]:!px-3.5">
         <VDescriptionItem label="ID" :content="selectedTheme?.metadata.name" />
         <VDescriptionItem
           :label="$t('core.theme.detail.fields.description')"

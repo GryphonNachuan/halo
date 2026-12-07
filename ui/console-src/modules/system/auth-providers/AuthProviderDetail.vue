@@ -215,7 +215,7 @@ const description = computed(() => {
       </template>
       <div class="bg-surface">
         <div v-if="activeTab === 'detail'">
-          <VDescription>
+          <VDescription class="[&_.description-item-wrapper]:!px-3.5">
             <VDescriptionItem
               :label="
                 $t('core.identity_authentication.detail.fields.display_name')

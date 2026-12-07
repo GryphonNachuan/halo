@@ -26,16 +26,16 @@ const canViewRoles = computed(() =>
       <VDescriptionItem
         :label="$t('core.user.detail.fields.display_name')"
         :content="user?.user.spec.displayName"
-        class="!px-2"
+        class="!px-3.5"
       />
       <VDescriptionItem
         :label="$t('core.user.detail.fields.username')"
         :content="user?.user.metadata.name"
-        class="!px-2"
+        class="!px-3.5"
       />
       <VDescriptionItem
         :label="$t('core.user.detail.fields.email')"
-        class="!px-2"
+        class="!px-3.5"
       >
         <div v-if="user?.user.spec.email" class="flex items-center space-x-2">
           <span>
@@ -58,7 +58,7 @@ const canViewRoles = computed(() =>
       </VDescriptionItem>
       <VDescriptionItem
         :label="$t('core.user.detail.fields.roles')"
-        class="!px-2"
+        class="!px-3.5"
       >
         <VSpace>
           <VTag
@@ -83,12 +83,12 @@ const canViewRoles = computed(() =>
       <VDescriptionItem
         :label="$t('core.user.detail.fields.bio')"
         :content="user?.user.spec?.bio || $t('core.common.text.none')"
-        class="!px-2"
+        class="!px-3.5"
       />
       <VDescriptionItem
         :label="$t('core.user.detail.fields.creation_time')"
         :content="utils.date.format(user?.user.metadata?.creationTimestamp)"
-        class="!px-2"
+        class="!px-3.5"
       />
     </VDescription>
   </div>

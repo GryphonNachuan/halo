@@ -26,16 +26,16 @@ const emailVerifyModal = ref(false);
       <VDescriptionItem
         :label="$t('core.uc_profile.detail.fields.display_name')"
         :content="currentUser?.user.spec.displayName"
-        class="!px-2"
+        class="!px-3.5"
       />
       <VDescriptionItem
         :label="$t('core.uc_profile.detail.fields.username')"
         :content="currentUser?.user.metadata.name"
-        class="!px-2"
+        class="!px-3.5"
       />
       <VDescriptionItem
         :label="$t('core.uc_profile.detail.fields.email')"
-        class="!px-2"
+        class="!px-3.5"
       >
         <div v-if="currentUser" class="w-full xl:w-1/2">
           <VAlert
@@ -84,7 +84,7 @@ const emailVerifyModal = ref(false);
       </VDescriptionItem>
       <VDescriptionItem
         :label="$t('core.uc_profile.detail.fields.roles')"
-        class="!px-2"
+        class="!px-3.5"
       >
         <VSpace>
           <VTag v-for="role in currentUser?.roles" :key="role.metadata.name">
@@ -101,14 +101,14 @@ const emailVerifyModal = ref(false);
       <VDescriptionItem
         :label="$t('core.uc_profile.detail.fields.bio')"
         :content="currentUser?.user.spec?.bio || $t('core.common.text.none')"
-        class="!px-2"
+        class="!px-3.5"
       />
       <VDescriptionItem
         :label="$t('core.uc_profile.detail.fields.creation_time')"
         :content="
           utils.date.format(currentUser?.user.metadata?.creationTimestamp)
         "
-        class="!px-2"
+        class="!px-3.5"
       />
     </VDescription>
 
